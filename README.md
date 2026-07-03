@@ -15,4 +15,4 @@
 Qualquer dúvida entre em contato
 <a href="mailto:XXXXXXX@escola.pr.gov.br" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"/></a>
 
-![](https://giphy.medium.com/giphy-2019-year-in-review-c2fd75c703b8)
+![](https://media1.tenor.com/m/6VV0UOv3P7wAAAAC/happy-bobby-bonilla-day-bobby-bonilla-day.gif)
